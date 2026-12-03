@@ -1,0 +1,36 @@
+{
+  "name": "xiangchang-product-studio",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "start": "npm run dev",
+    "build": "tsc --noEmit && vite build",
+    "check": "tsc --noEmit",
+    "configure": "node server/secrets.mjs",
+    "dev:netlify": "netlify dev"
+  },
+  "dependencies": {
+    "heic2any": "^0.0.4",
+    "lucide-react": "^1.31.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "@netlify/blobs": "latest",
+    "@netlify/functions": "latest"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.2.1",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "tailwindcss": "4.2.1",
+    "typescript": "5.9.3",
+    "vite": "8.0.13",
+    "netlify-cli": "latest"
+  },
+  "type": "module"
+}
